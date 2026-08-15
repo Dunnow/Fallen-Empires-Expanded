@@ -67,7 +67,7 @@ country_event = {
                 planet_event = { id = fex_core.10 }
             }
             else = {
-                set_planet_flag = fex_bespoke_world
+                set_carrier_flag = fex_bespoke_world
             }
 
         }
@@ -376,21 +376,21 @@ planet_event = {
                         fex_set_hunting_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = { has_planet_flag = fex_hunting_world } }
+                            owner = { any_owned_planet = { has_carrier_flag = fex_hunting_world } }
                         }
                     }
                     100 = {
                         fex_set_martial_order_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = { has_planet_flag = fex_martial_order_world } }
+                            owner = { any_owned_planet = { has_carrier_flag = fex_martial_order_world } }
                         }
                     }
                     50 = { # Reduced chance because it's generic
                         fex_set_mausoleum_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = { has_planet_flag = fex_mausoleum_world } }
+                            owner = { any_owned_planet = { has_carrier_flag = fex_mausoleum_world } }
                         }
                     }
                     # Small chance of nothing so we dont get stuck in an infinite loop
@@ -420,14 +420,14 @@ planet_event = {
                         fex_set_leviathan_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = {  has_planet_flag = fex_leviathan_world } }
+                            owner = { any_owned_planet = {  has_carrier_flag = fex_leviathan_world } }
                         }
                     }
                     50 = { # Reduced chance because it's generic
                         fex_set_mausoleum_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = {  has_planet_flag = fex_mausoleum_world } }
+                            owner = { any_owned_planet = {  has_carrier_flag = fex_mausoleum_world } }
                         }
                     }
                      # Small chance of nothing so we dont get stuck in an infinite loop
@@ -457,21 +457,21 @@ planet_event = {
                         fex_set_experiment_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = { has_planet_flag = fex_experiment_world } }
+                            owner = { any_owned_planet = { has_carrier_flag = fex_experiment_world } }
                         }
                     }
                     100 = {
                         fex_set_ancilla_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = { has_planet_flag = fex_ancilla_world } }
+                            owner = { any_owned_planet = { has_carrier_flag = fex_ancilla_world } }
                         }
                     }
                     50 = { # Reduced chance because it's generic
                         fex_set_mausoleum_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = {  has_planet_flag = fex_mausoleum_world } }
+                            owner = { any_owned_planet = {  has_carrier_flag = fex_mausoleum_world } }
                         }
                     }
                      # Small chance of nothing so we dont get stuck in an infinite loop
@@ -500,14 +500,14 @@ planet_event = {
                         fex_set_shrine_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = { has_planet_flag = fex_shrine_world } }
+                            owner = { any_owned_planet = { has_carrier_flag = fex_shrine_world } }
                         }
                     }
                     50 = { # Reduced chance because it's generic
                         fex_set_mausoleum_world = yes
                         modifier = {
                             factor = 0
-                            owner = { any_owned_planet = {  has_planet_flag = fex_mausoleum_world } }
+                            owner = { any_owned_planet = {  has_carrier_flag = fex_mausoleum_world } }
                         }
                     }
                      # Small chance of nothing so we dont get stuck in an infinite loop

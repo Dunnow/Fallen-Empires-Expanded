@@ -14,7 +14,7 @@ building_fex_hunting_lodges= {
 		owner = {
 			is_fallen_empire_xenophobe = yes
 		}
-		has_planet_flag = fex_hunting_world
+		has_carrier_flag = fex_hunting_world
 	}
 
 	destroy_trigger = {
@@ -59,7 +59,7 @@ building_fex_runestones = {
 			is_country_type = primitive
 			has_pre_ftl_age = fex_exodite_age
 		}
-		has_planet_flag = fex_exodite_planet
+		has_carrier_flag = fex_exodite_planet
 	}
 
 	destroy_trigger = {
@@ -109,7 +109,7 @@ building_fex_exodite_settlements = {
 			is_primitive = yes
 			is_hive_empire = no
 		}
-		has_planet_flag = fex_exodite_planet
+		has_carrier_flag = fex_exodite_planet
 	}
 
 	destroy_trigger = {
@@ -136,7 +136,7 @@ building_fex_exodite_settlements = {
 			owner = {
 				is_primitive = yes
 			}
-			has_planet_flag = fex_exodite_planet
+			has_carrier_flag = fex_exodite_planet
 		}
 
 		planet_housing_add = 1000
@@ -163,7 +163,7 @@ building_fex_scientific_outposts = {
 		owner = {
 			is_fallen_empire_materialist = yes
 		}
-		has_planet_flag = fex_experiment_world
+		has_carrier_flag = fex_experiment_world
 	}
 
 	destroy_trigger = {
