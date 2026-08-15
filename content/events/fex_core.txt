@@ -85,6 +85,10 @@ country_event = {
                 limit = { is_planet_class = pc_city}
                 add_modifier = { modifier = fex_fe_terraforming_ecu }
             }
+            else_if = {
+                limit = { is_planet_class = pc_volcanic}
+                add_modifier = { modifier = fex_fe_volcanic_legacy }
+            }
             else = {
                 add_modifier = { modifier = fex_fe_terraforming }
             }
@@ -95,6 +99,7 @@ country_event = {
             limit = {
                 is_colonizable = yes
                 is_colony = no
+                NOT = { is_planet_class = pc_volcanic } # That's a bit silly
             }
             add_modifier = { modifier = fex_decayed_fe_terraforming }
         }
@@ -108,6 +113,7 @@ country_event = {
                     limit = {
                         is_colonizable = yes
                         NOT = { has_modifier = holy_planet}
+                        NOT = { is_planet_class = pc_volcanic }
                     }
                     add_modifier = { modifier = fex_decayed_fe_terraforming }
                 }
