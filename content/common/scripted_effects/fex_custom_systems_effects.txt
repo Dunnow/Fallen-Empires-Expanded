@@ -77,7 +77,7 @@ fex_setup_exodite_planet = {
     remove_building = building_colony_shelter
     add_building = building_fex_exodite_settlements
 	add_building = building_fex_runestones
-    create_pop = {
+    create_pop_group = {
         species = event_target:fex_xenophile_fe.species
         size = 900
     }
@@ -330,7 +330,7 @@ fex_setup_exile_planet = {
 
 	add_deposit = d_arcane_replicator
 
-	create_pop = {
+	create_pop_group = {
 		species = event_target:fex_xenophobe_fe.species
 		size = 1400
 	}
@@ -351,7 +351,7 @@ fex_setup_exile_planet = {
 				set_citizenship_type = { country = event_target:fex_xenophobe_exiles_country type = citizenship_slavery cooldown = yes }
             }
         }
-        create_pop = { species = event_target:fex_slave_target }
+        create_pop_group = { species = event_target:fex_slave_target }
     }
 }
 

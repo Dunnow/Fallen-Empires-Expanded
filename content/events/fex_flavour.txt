@@ -188,7 +188,7 @@ planet_event = {
 					}
 				}
 			}
-			create_pop = {
+			create_pop_group = {
 				species = event_target:fex_xenophile_fe.species
 				size = 100
 			}
@@ -1024,7 +1024,7 @@ country_event = {
 					remove_pop_amount = 100
 				}
 				event_target:fex_xenophobe_exiles_country.capital_scope = {
-					create_pop = {
+					create_pop_group = {
 						species = event_target:fex_stolen_pop_group.species
 						size = 100
 					}
