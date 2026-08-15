@@ -41,8 +41,8 @@ fex_is_bespoke_fe_world = {
         solar_system = {
             is_capital_system = yes
         }
-        has_planet_flag = fe_the_preserve
-        has_planet_flag = fex_the_archives
+        has_carrier_flag = fe_the_preserve
+        has_carrier_flag = fex_the_archives
         # The Archives dont have a flag in vanilla
         AND = {
             owner = {
@@ -50,7 +50,7 @@ fex_is_bespoke_fe_world = {
             }
             is_planet_class = pc_gaia
             NOT = {
-                has_planet_flag = fex_experiment_world
+                has_carrier_flag = fex_experiment_world
             }
         }
     }
@@ -58,7 +58,7 @@ fex_is_bespoke_fe_world = {
 
 fex_is_exodite_country = {
     capital_scope = {
-        has_planet_flag = fex_exodite_planet
+        has_carrier_flag = fex_exodite_planet
     }
 }
 
